@@ -60,11 +60,11 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><a href="https://upclass-beta.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/UpClass">Código</a></sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://hubclass.vercel.app"><img src="assets/hubclass.webp" alt="Hero da landing da Hub Academy com BLACK FRIDAY em metal líquido" width="100%"></a>
+      <a href="https://hubclasss.vercel.app/"><img src="assets/hubclass.webp" alt="Hero da landing da Hub Academy com BLACK FRIDAY em metal líquido" width="100%"></a>
       <br><b>Hubclass</b>
       <br><sub>Landing da Hub Academy com título em metal líquido, fumaça em WebGL e vídeos do Google Flow.</sub>
       <br><sub><code>Vite</code> <code>GSAP</code> <code>OGL</code> <code>Lenis</code></sub>
-      <br><sub><a href="https://hubclass.vercel.app">Ver ao vivo</a> · código privado</sub>
+      <br><sub><a href="https://hubclasss.vercel.app/">Ver ao vivo</a> · código privado</sub>
     </td>
     <td width="25%" valign="top">
       <a href="https://nebulaproject-nu.vercel.app"><img src="assets/nebula.webp" alt="Hero do Nébula com o orbe de vidro e o anel de partículas" width="100%"></a>
