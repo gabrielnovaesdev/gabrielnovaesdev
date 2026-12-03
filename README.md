@@ -1,135 +1,164 @@
-<img src="assets/banner.svg" alt="Gabriel Novaes, front-end developer" width="100%">
+<img src="assets/banner.svg" alt="Gabriel Novaes, desenvolvedor front-end" width="100%">
 
 <br>
 
-Hi! I'm **Gabriel**, a **Brazilian** <img src="assets/br.svg" width="26" alt="Brazilian flag"> front-end developer with a degree in Systems Analysis and Development and **over a year of experience** in the field. I build websites and interfaces with a focus on art direction, fluid animation and performance, and I use **generative AI, agents and MCP** as part of my process, from prototype to deploy.
+Olá! Sou o **Gabriel**, desenvolvedor front-end **brasileiro** <img src="assets/br.svg" width="26" alt="Bandeira do Brasil">, formado em Análise e Desenvolvimento de Sistemas e com **mais de um ano de experiência** na área. Crio sites e interfaces com foco em direção de arte, animação fluida e desempenho, e uso **IA generativa, agentes e MCP** no meu processo, do protótipo ao deploy.
 
-I like projects where design meets engineering: a 3D journey driven by scroll, a site with a WebGL scene, a landing page with a liquid-metal headline, sites for real brands (a clinic and school, an iPhone brand, a mobile-market education platform, a pizzeria) and a store with Pix checkout.
+Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma plataforma de cursos e uma pizzaria.
 
 <div align="center">
 
 <p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gabrielnovaesdev@gmail.com"><img src="assets/contact-gmail.svg" alt="Email: gabrielnovaesdev@gmail.com" height="44"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gabrielnovaesdev@gmail.com"><img src="assets/contact-gmail.svg" alt="E-mail: gabrielnovaesdev@gmail.com" height="44"></a>
   <a href="https://linkedin.com/in/gabrielnovaesdev"><img src="assets/contact-linkedin.svg" alt="LinkedIn: gabrielnovaesdev" height="44"></a>
   <a href="https://www.instagram.com/gb__novaes/"><img src="assets/contact-instagram.svg" alt="Instagram: @gb__novaes" height="44"></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=gabrielnovaesdev&label=profile%20views&color=8e8e8e&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=gabrielnovaesdev&label=visitas%20ao%20perfil&color=8e8e8e&style=flat-square" alt="Visitas ao perfil">
 
 </div>
 
-## Featured projects
+## Projetos em destaque
 
 <table>
   <tr>
     <td width="25%" valign="top">
-      <a href="https://monolito-three.vercel.app"><img src="assets/monolito.webp" alt="Hero of the Monólito site: a stone monolith in the desert at dusk" width="100%"></a>
+      <a href="https://gabrielnovaesdev.github.io/portfolio/"><img src="assets/portfolio.webp" alt="Retrato do Gabriel em preto e branco no topo do portfólio" width="100%"></a>
+      <br><b>Portfólio</b>
+      <br><sub>Meu portfólio em preto, branco e vermelho: vídeo em loop no topo, projetos em vídeo e versão em três idiomas.</sub>
+      <br><sub><code>GSAP</code> <code>SplitText</code> <code>Lenis</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.github.io/portfolio/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/portfolio">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://gabrielnovaesdev.github.io/BMW-Landingpage/"><img src="assets/bmw.webp" alt="BMW M3 Competition verde estacionado ao entardecer" width="100%"></a>
+      <br><b>BMW M3</b>
+      <br><sub>Passeio em vídeo guiado pela rolagem: o carro gira e mostra cada detalhe com cartões e a ficha técnica.</sub>
+      <br><sub><code>JavaScript</code> <code>GSAP</code> <code>Vídeo</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.github.io/BMW-Landingpage/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/BMW-Landingpage">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://gabrielnovaesdev.github.io/HeroClone-Teste/"><img src="assets/heroclone.webp" alt="Peças 3D em branco, preto e azul em queda livre" width="100%"></a>
+      <br><b>Hero Clone</b>
+      <br><sub>Estudo de movimento: hero 3D refeito do zero, com física, peças geradas por código e rastro do mouse.</sub>
+      <br><sub><code>Three.js</code> <code>WebGL</code> <code>Física</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.github.io/HeroClone-Teste/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/HeroClone-Teste">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://monolito-three.vercel.app"><img src="assets/monolito.webp" alt="Hero do Monólito: um monólito de pedra no deserto ao entardecer" width="100%"></a>
       <br><b>Monólito</b>
-      <br><sub>Fictional architecture studio as a single scroll-driven 3D journey, with buildings modeled in Blender.</sub>
+      <br><sub>Estúdio de arquitetura fictício como uma única jornada 3D guiada pela rolagem, com prédios modelados no Blender.</sub>
       <br><sub><code>Three.js</code> <code>WebGL</code> <code>GSAP</code> <code>Blender</code></sub>
-      <br><sub><a href="https://monolito-three.vercel.app">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/monolito">Code</a></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://upclass-beta.vercel.app/"><img src="assets/upclass-hero.webp" alt="Upclass hero with the logo in large letters over a stage of purple light" width="100%"></a>
-      <br><b>Upclass</b>
-      <br><sub>iPhone brand site with a WebGL 3D bolt and a brand film that follows the scroll.</sub>
-      <br><sub><code>Three.js</code> <code>GSAP</code> <code>Lenis</code> <code>Vite</code></sub>
-      <br><sub><a href="https://upclass-beta.vercel.app/">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/UpClass">Code</a></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://hubclass.vercel.app"><img src="assets/hubclass.webp" alt="Hub Academy landing hero with BLACK FRIDAY in liquid metal" width="100%"></a>
-      <br><b>Hubclass</b>
-      <br><sub>Hub Academy landing with a liquid-metal headline, WebGL smoke and Google Flow loops.</sub>
-      <br><sub><code>Vite</code> <code>GSAP</code> <code>OGL</code> <code>Lenis</code></sub>
-      <br><sub><a href="https://hubclass.vercel.app">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/HubClass">Code</a></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://nebulaproject-nu.vercel.app"><img src="assets/nebula.webp" alt="Hero of the Nébula site with the glass orb and the particle ring" width="100%"></a>
-      <br><b>Nébula</b>
-      <br><sub>Framework-free studio site: Google Flow (Veo) hero video with a liquid-glass WebGL orb fallback.</sub>
-      <br><sub><code>Three.js</code> <code>GSAP</code> <code>Lenis</code> <code>Google Flow</code></sub>
-      <br><sub><a href="https://nebulaproject-nu.vercel.app">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/Nebula">Code</a></sub>
+      <br><sub><a href="https://monolito-three.vercel.app">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/monolito">Código</a></sub>
     </td>
   </tr>
   <tr>
     <td width="25%" valign="top">
-      <a href="https://pizzaria-cinthya.vercel.app/"><img src="assets/pizzaria.webp" alt="Wood-fired oven with a lit fire and the phrase: Since 1990, the oven never went out" width="100%"></a>
-      <br><b>Pizzaria Cinthya</b>
-      <br><sub>Pizzeria landing in Nova Iguaçu (RJ), with an oven video and ordering via WhatsApp.</sub>
-      <br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
-      <br><sub><a href="https://pizzaria-cinthya.vercel.app/">Live demo</a> · client project, private code</sub>
+      <a href="https://upclass-beta.vercel.app/"><img src="assets/upclass-hero.webp" alt="Hero da Upclass com o logotipo em letras grandes sobre luz roxa" width="100%"></a>
+      <br><b>Upclass</b>
+      <br><sub>Site de uma marca de iPhones com raio 3D em WebGL e um filme que acompanha a rolagem.</sub>
+      <br><sub><code>Three.js</code> <code>GSAP</code> <code>Lenis</code> <code>Vite</code></sub>
+      <br><sub><a href="https://upclass-beta.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/UpClass">Código</a></sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://orbita-eta-three.vercel.app/"><img src="assets/orbita.webp" alt="Órbita home page, store for the iPhone 17 line" width="100%"></a>
+      <a href="https://hubclass.vercel.app"><img src="assets/hubclass.webp" alt="Hero da landing da Hub Academy com BLACK FRIDAY em metal líquido" width="100%"></a>
+      <br><b>Hubclass</b>
+      <br><sub>Landing da Hub Academy com título em metal líquido, fumaça em WebGL e vídeos do Google Flow.</sub>
+      <br><sub><code>Vite</code> <code>GSAP</code> <code>OGL</code> <code>Lenis</code></sub>
+      <br><sub><a href="https://hubclass.vercel.app">Ver ao vivo</a> · código privado</sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://nebulaproject-nu.vercel.app"><img src="assets/nebula.webp" alt="Hero do Nébula com o orbe de vidro e o anel de partículas" width="100%"></a>
+      <br><b>Nébula</b>
+      <br><sub>Estúdio fictício sem framework: vídeo do Google Flow (Veo) no topo e orbe de vidro em WebGL como alternativa.</sub>
+      <br><sub><code>Three.js</code> <code>GSAP</code> <code>Lenis</code> <code>Google Flow</code></sub>
+      <br><sub><a href="https://nebulaproject-nu.vercel.app">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/Nebula">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://orbita-eta-three.vercel.app/"><img src="assets/orbita.webp" alt="Página inicial da Órbita, loja da linha iPhone 17" width="100%"></a>
       <br><b>Órbita</b>
-      <br><sub>iPhone 17 showcase with WebM videos, 80% lighter and looping.</sub>
+      <br><sub>Vitrine da linha iPhone 17 com vídeos em WebM, 80% mais leves e em loop.</sub>
       <br><sub><code>JavaScript</code> <code>GSAP</code> <code>Node.js</code></sub>
-      <br><sub><a href="https://orbita-eta-three.vercel.app/">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/Iphone">Code</a></sub>
+      <br><sub><a href="https://orbita-eta-three.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/Iphone">Código</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="25%" valign="top">
-      <a href="https://siterosazul.vercel.app/"><img src="assets/rosazul.webp" alt="Rosazul home page" width="100%"></a>
-      <br><b>Rosazul</b>
-      <br><sub>Site for a multidisciplinary clinic and inclusive school in Vila Isabel (RJ).</sub>
+      <a href="https://pizzaria-cinthya.vercel.app/"><img src="assets/pizzaria.webp" alt="Forno a lenha aceso com a frase: Desde 1990, o forno nunca apagou" width="100%"></a>
+      <br><b>Pizzaria Cinthya</b>
+      <br><sub>Landing de pizzaria em Nova Iguaçu (RJ), com vídeo do forno e pedido pelo WhatsApp.</sub>
       <br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
-      <br><sub><a href="https://siterosazul.vercel.app/">Live demo</a></sub>
+      <br><sub><a href="https://pizzaria-cinthya.vercel.app/">Ver ao vivo</a> · projeto de cliente</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://spotifyrework.vercel.app/"><img src="assets/spotifyrework.webp" alt="SpotifyRework home screen: the word PREMIUM over the green Spotify symbol" width="100%"></a>
+      <a href="https://siterosazul.vercel.app/"><img src="assets/rosazul.webp" alt="Página inicial do site da Rosazul" width="100%"></a>
+      <br><b>Rosazul</b>
+      <br><sub>Site de uma clínica multidisciplinar e escola inclusiva em Vila Isabel (RJ).</sub>
+      <br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+      <br><sub><a href="https://siterosazul.vercel.app/">Ver ao vivo</a> · projeto de cliente</sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://spotifyrework.vercel.app/"><img src="assets/spotifyrework.webp" alt="SpotifyRework: a palavra PREMIUM sobre o símbolo verde do Spotify" width="100%"></a>
       <br><b>SpotifyRework</b>
-      <br><sub>Spotify Premium landing redesigned as an animated poster wall.</sub>
+      <br><sub>Landing do Spotify Premium repensada como um muro de lambe-lambe animado.</sub>
       <br><sub><code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>GSAP</code></sub>
-      <br><sub><a href="https://spotifyrework.vercel.app/">Live demo</a> · <a href="https://github.com/gabrielnovaesdev/SpotifyRework">Code</a></sub>
+      <br><sub><a href="https://spotifyrework.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/SpotifyRework">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://gabrielnovaesdev.github.io/NovaeStore/"><img src="assets/novaestore.webp" alt="Página inicial da NovaeStore: Seu próximo nível começa aqui" width="100%"></a>
+      <br><b>NovaeStore</b>
+      <br><sub>Loja de jogos digitais com checkout via Pix, pagamento acompanhado em tempo real e webhook seguro.</sub>
+      <br><sub><code>React</code> <code>TypeScript</code> <code>Supabase</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.github.io/NovaeStore/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/NovaeStore">Código</a></sub>
     </td>
   </tr>
 </table>
 
-### More projects
+### Mais projetos
 
-| Project | What it is | Stack |
+| Projeto | O que é | Stack |
 |---|---|---|
-| [NovaeStore](https://github.com/gabrielnovaesdev/NovaeStore) | Digital game store with Pix checkout, real-time payment tracking and a secure webhook · [live demo](https://gabrielnovaesdev.github.io/NovaeStore/) | React, TypeScript, Supabase |
-| [BarberGo](https://github.com/gabrielnovaesdev/BarberGo) | At-home barber app, from booking to tracking the appointment | React Native, Expo |
-| [Portfolio](https://github.com/gabrielnovaesdev/portfolio) | My portfolio: animated intro, reel and a project list with a video of each one | HTML, CSS, GSAP, Lenis |
+| [BarberGo](https://github.com/gabrielnovaesdev/BarberGo) | App de barbeiro em domicílio, do agendamento ao acompanhamento do atendimento | React Native, Expo |
 
 <details>
-<summary><b>Coursework and study projects</b></summary>
+<summary><b>Estudos e projetos da faculdade</b></summary>
 
 <br>
 
-| Project | What it is | Stack |
+| Projeto | O que é | Stack |
 |---|---|---|
-| [APS_POO](https://github.com/gabrielnovaesdev/APS_POO) | Group project for Object-Oriented Programming | Java |
-| [Estudos-C](https://github.com/gabrielnovaesdev/Estudos-C) | Logic, data structures and records in C and C++ | C, C++ |
-| [Estudos](https://github.com/gabrielnovaesdev/Estudos) | Algorithms in pseudocode with VisuAlg | Portugol |
-| [Blog-tecnol-gico](https://github.com/gabrielnovaesdev/Blog-tecnol-gico) | Blog layout, one of my first web projects | HTML, CSS |
-| [Jogo-da-velha](https://github.com/gabrielnovaesdev/Jogo-da-velha) | Two-player game in the browser | JavaScript, jQuery |
+| [APS_POO](https://github.com/gabrielnovaesdev/APS_POO) | Projeto em grupo de Programação Orientada a Objetos | Java |
+| [Estudos-C](https://github.com/gabrielnovaesdev/Estudos-C) | Lógica, estruturas e registros em C e C++ | C, C++ |
+| [Estudos](https://github.com/gabrielnovaesdev/Estudos) | Algoritmos em pseudocódigo no VisuAlg | Portugol |
+| [Blog-tecnol-gico](https://github.com/gabrielnovaesdev/Blog-tecnol-gico) | Layout de blog, um dos meus primeiros projetos web | HTML, CSS |
+| [Jogo-da-velha](https://github.com/gabrielnovaesdev/Jogo-da-velha) | Jogo para dois jogadores no navegador | JavaScript, jQuery |
 
 </details>
 
-## How I work
+## Como eu trabalho
 
-| Practice | How it shows up in my projects |
+| Prática | Como aparece nos projetos |
 |---|---|
-| **3D art direction** | Scenes with real HDRIs, PBR materials, post-processing and models built by script in Blender. |
-| **Generative video on the web** | Loops and intros generated in Google Flow (Veo), with the background removed by script and a WebGL fallback when the video fails to load. |
-| **Accessibility and performance** | `prefers-reduced-motion` respected, a static version, keyboard navigation and a lighter version for mobile. |
+| **Direção de arte em 3D** | Cenas com HDRIs reais, materiais PBR, pós-processamento e modelos feitos por script no Blender. |
+| **Vídeo guiado pela rolagem** | Vídeos preparados para responder à rolagem sem travar, nos dois sentidos, com cartões e capítulos sincronizados. |
+| **Vídeo generativo na web** | Loops e aberturas gerados no Google Flow (Veo), com fundo removido por script e alternativa em WebGL quando o vídeo não carrega. |
+| **Acessibilidade e desempenho** | `prefers-reduced-motion` respeitado, versão estática, navegação por teclado e versão mais leve para o celular. |
 
 ## Stack
 
 <img src="assets/stack.svg" alt="Stack: HTML, CSS, JavaScript, TypeScript, React, Vite, Bootstrap, jQuery; Three.js, WebGL, GSAP, OGL, Lenis, Blender; Node.js, Supabase, PostgreSQL, Expo; Git, GitHub, Vercel, Docker, npm; Python, Java, C, C++, WordPress" width="100%">
 
-## AI and MCPs
+## IA e MCP
 
-<img src="assets/ai-stack.svg" alt="AI in my workflow: Claude, Claude Code, Gemini, ChatGPT, MCP; Google Flow, Veo, image generation; Google AI Studio, NotebookLM" width="100%">
+<img src="assets/ai-stack.svg" alt="IA no meu fluxo de trabalho: Claude, Claude Code, Gemini, ChatGPT, MCP; Google Flow, Veo, geração de imagens; Google AI Studio, NotebookLM" width="100%">
 
-**MCP** (Model Context Protocol) connects the model to the project's tools: in my workflow, Claude controls the browser to test pages and capture screenshots. Media prompts are written with Claude, and the videos and images come out of Google Flow.
+**MCP** (Model Context Protocol) liga o modelo às ferramentas do projeto: no meu fluxo, o Claude controla o navegador para testar as páginas e capturar telas. Os prompts de mídia são escritos com o Claude, e os vídeos e imagens saem do Google Flow.
 
-## Right now
+## Agora
 
-- Going deeper into React, TypeScript and serverless back-ends with Supabase
-- Studying 3D websites, cinematic cameras and scroll-driven animation (GSAP and WebGL)
-- Bringing AI-generated media (Google Flow) and MCP agents into my website-building process
+- Aprofundando em React, TypeScript e back-end serverless com Supabase
+- Estudando sites 3D, câmera cinematográfica e animação guiada pela rolagem (GSAP e WebGL)
+- Levando mídia gerada por IA (Google Flow) e agentes com MCP para o meu processo de criação de sites
 
 <br>
 
-<sub>Open to opportunities and projects. Reach me on <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a>.</sub>
+<sub>Aberto a oportunidades e projetos. Fale comigo pelo <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a>.</sub>
