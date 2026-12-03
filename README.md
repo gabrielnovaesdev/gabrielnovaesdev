@@ -23,7 +23,7 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
 <table>
   <tr>
     <td width="25%" valign="top">
-      <a href="https://gabrielnovaesdev.github.io/portfolio/"><img src="assets/portfolio.webp" alt="Retrato do Gabriel em preto e branco no topo do portfólio" width="100%"></a>
+      <a href="https://gabrielnovaesdev.github.io/portfolio/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Transformo ideias em experiências inesquecíveis, com o retrato do Gabriel sobre fundo vermelho" width="100%"></a>
       <br><b>Portfólio</b>
       <br><sub>Meu portfólio em preto, branco e vermelho: vídeo em loop no topo, projetos em vídeo e versão em três idiomas.</sub>
       <br><sub><code>GSAP</code> <code>SplitText</code> <code>Lenis</code></sub>
