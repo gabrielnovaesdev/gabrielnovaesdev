@@ -4,7 +4,7 @@
 
 Olá! Sou o **Gabriel**, desenvolvedor front-end **brasileiro** <img src="assets/br.svg" width="26" alt="Bandeira do Brasil">, formado em Análise e Desenvolvimento de Sistemas e com **mais de um ano de experiência** na área. Crio sites e interfaces com foco em direção de arte, animação fluida e desempenho, e uso **IA generativa, agentes e MCP** no meu processo, do protótipo ao deploy.
 
-Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma plataforma de cursos e uma pizzaria.
+Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma loja de iPhones em live de Natal, uma plataforma de cursos e uma pizzaria.
 
 <div align="center">
 
@@ -22,6 +22,13 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
 
 <table>
   <tr>
+    <td width="25%" valign="top">
+      <a href="https://oliverstorerj.vercel.app/"><img src="assets/oliver.webp" alt="Mega Live de Natal da Oliver Store: iPhones 3D flutuando e o botão Entrar no Grupo VIP" width="100%"></a>
+      <br><b>Oliver Store</b>
+      <br><sub>Página da live de Natal de uma loja de iPhones em Belford Roxo (RJ): iPhones em 3D, catálogo para girar na mão e contagem regressiva.</sub>
+      <br><sub><code>React</code> <code>Three.js</code> <code>Motion</code> <code>Vite</code></sub>
+      <br><sub><a href="https://oliverstorerj.vercel.app/">Ver ao vivo</a> · projeto de cliente</sub>
+    </td>
     <td width="25%" valign="top">
       <a href="https://gabrielnovaesdev.github.io/portfolio/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Transformo ideias em experiências inesquecíveis, com o retrato do Gabriel sobre fundo vermelho" width="100%"></a>
       <br><b>Portfólio</b>
@@ -43,6 +50,8 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><code>Three.js</code> <code>WebGL</code> <code>Física</code></sub>
       <br><sub><a href="https://gabrielnovaesdev.github.io/HeroClone-Teste/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/HeroClone-Teste">Código</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="25%" valign="top">
       <a href="https://monolito-three.vercel.app"><img src="assets/monolito.webp" alt="Hero do Monólito: um monólito de pedra no deserto ao entardecer" width="100%"></a>
       <br><b>Monólito</b>
@@ -50,8 +59,6 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><code>Three.js</code> <code>WebGL</code> <code>GSAP</code> <code>Blender</code></sub>
       <br><sub><a href="https://monolito-three.vercel.app">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/monolito">Código</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="25%" valign="top">
       <a href="https://upclass-beta.vercel.app/"><img src="assets/upclass-hero.webp" alt="Hero da Upclass com o logotipo em letras grandes sobre luz roxa" width="100%"></a>
       <br><b>Upclass</b>
@@ -72,13 +79,6 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub>Estúdio fictício sem framework: vídeo do Google Flow (Veo) no topo e orbe de vidro em WebGL como alternativa.</sub>
       <br><sub><code>Three.js</code> <code>GSAP</code> <code>Lenis</code> <code>Google Flow</code></sub>
       <br><sub><a href="https://nebulaproject-nu.vercel.app">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/Nebula">Código</a></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://orbita-eta-three.vercel.app/"><img src="assets/orbita.webp" alt="Página inicial da Órbita, loja da linha iPhone 17" width="100%"></a>
-      <br><b>Órbita</b>
-      <br><sub>Vitrine da linha iPhone 17 com vídeos em WebM, 80% mais leves e em loop.</sub>
-      <br><sub><code>JavaScript</code> <code>GSAP</code> <code>Node.js</code></sub>
-      <br><sub><a href="https://orbita-eta-three.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/Iphone">Código</a></sub>
     </td>
   </tr>
   <tr>
@@ -117,7 +117,8 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [BarberGo](https://github.com/gabrielnovaesdev/BarberGo) | App de barbeiro em domicílio, do agendamento ao acompanhamento do atendimento | React Native, Expo |
+| [Órbita](https://orbita-eta-three.vercel.app/) | Vitrine da linha iPhone 17 com os aparelhos em movimento e vídeos em WebM 80% mais leves · [código](https://github.com/gabrielnovaesdev/Iphone) | JavaScript, GSAP |
+| BarberGo | App de barbeiro em domicílio, do agendamento ao acompanhamento do atendimento (código privado) | React Native, Expo |
 
 <details>
 <summary><b>Estudos e projetos da faculdade</b></summary>
