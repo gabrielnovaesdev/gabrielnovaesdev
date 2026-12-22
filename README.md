@@ -30,11 +30,11 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><a href="https://oliverstorerj.vercel.app/">Ver ao vivo</a> · projeto de cliente</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://gabrielnovaesdev.github.io/portfolio/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Transformo ideias em experiências inesquecíveis, com o retrato do Gabriel sobre fundo vermelho" width="100%"></a>
+      <a href="https://portfolio-coral-gamma-mmz7f80vf7.vercel.app/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Transformo ideias em experiências inesquecíveis, com o retrato do Gabriel sobre fundo vermelho" width="100%"></a>
       <br><b>Portfólio</b>
       <br><sub>Meu portfólio em preto, branco e vermelho: vídeo em loop no topo, projetos em vídeo e versão em três idiomas.</sub>
       <br><sub><code>GSAP</code> <code>SplitText</code> <code>Lenis</code></sub>
-      <br><sub><a href="https://gabrielnovaesdev.github.io/portfolio/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/portfolio">Código</a></sub>
+      <br><sub><a href="https://portfolio-coral-gamma-mmz7f80vf7.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/portfolio">Código</a></sub>
     </td>
     <td width="25%" valign="top">
       <a href="https://gabrielnovaesdev.github.io/BMW-Landingpage/"><img src="assets/bmw.webp" alt="BMW M3 Competition verde estacionado ao entardecer" width="100%"></a>
