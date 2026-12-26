@@ -2,7 +2,7 @@
 
 <br>
 
-Olá! Sou o **Gabriel**, desenvolvedor front-end **brasileiro** <img src="assets/br.svg" width="26" alt="Bandeira do Brasil">, formado em Análise e Desenvolvimento de Sistemas e com **mais de um ano de experiência** na área. Crio sites e interfaces com foco em direção de arte, animação fluida e desempenho, e uso **IA generativa, agentes e MCP** no meu processo, do protótipo ao deploy.
+Olá! Sou o **Gabriel**, desenvolvedor front-end **brasileiro** <img src="assets/br.svg" width="26" alt="Bandeira do Brasil">, formado em Análise e Desenvolvimento de Sistemas e com **mais de um ano de experiência** na área. Crio sites e interfaces com foco em direção de arte, animação fluida e desempenho, e uso **IA generativa, agentes em paralelo (na IDE Orca) e MCP** no meu processo, do protótipo ao deploy.
 
 Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma loja de iPhones em live de Natal, uma plataforma de cursos, uma pizzaria e um barbeiro criador de conteúdo.
 
@@ -174,15 +174,18 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
 
 ## IA e MCP
 
-<img src="assets/ai-stack.svg" alt="IA no meu fluxo de trabalho: Claude, Claude Code, Gemini, ChatGPT, MCP; Google Flow, Veo, geração de imagens; Google AI Studio, NotebookLM" width="100%">
+<img src="assets/ai-stack.svg" alt="IA no meu fluxo de trabalho: Claude, Claude Code, Gemini, ChatGPT, MCP, Orca; Google Flow, Veo, geração de imagens; Google AI Studio, NotebookLM" width="100%">
 
 **MCP** (Model Context Protocol) liga o modelo às ferramentas do projeto: no meu fluxo, o Claude controla o navegador para testar as páginas e capturar telas. Os prompts de mídia são escritos com o Claude, e os vídeos e imagens saem do Google Flow.
+
+**Orca** é a IDE que uso para trabalhar com agentes: cada tarefa ganha a sua própria *worktree* do Git, com terminal próprio, e vários agentes (como o Claude Code) rodam em paralelo sem um mexer no código do outro. Eu reviso as mudanças de cada um, comento direto nas linhas alteradas e só então faço o commit.
 
 ## Agora
 
 - Aprofundando em React, TypeScript e back-end serverless com Supabase
 - Estudando sites 3D, câmera cinematográfica e animação guiada pela rolagem (GSAP e WebGL)
 - Levando mídia gerada por IA (Google Flow) e agentes com MCP para o meu processo de criação de sites
+- Organizando o desenvolvimento com vários agentes em paralelo na IDE Orca, um por tarefa
 
 <br>
 
