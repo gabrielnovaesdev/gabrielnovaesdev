@@ -4,7 +4,7 @@
 
 Olá! Sou o **Gabriel**, desenvolvedor front-end **brasileiro** <img src="assets/br.svg" width="26" alt="Bandeira do Brasil">, formado em Análise e Desenvolvimento de Sistemas e com **mais de um ano de experiência** na área. Crio sites e interfaces com foco em direção de arte, animação fluida e desempenho, e uso **IA generativa, agentes e MCP** no meu processo, do protótipo ao deploy.
 
-Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma loja de iPhones em live de Natal, uma plataforma de cursos e uma pizzaria.
+Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada pela rolagem, um carro que gira conforme a página desce, uma cena WebGL com física, uma landing com título em metal líquido e sites para marcas reais, como uma clínica e escola, uma marca de iPhones, uma loja de iPhones em live de Natal, uma plataforma de cursos, uma pizzaria e um barbeiro criador de conteúdo.
 
 <div align="center">
 
@@ -30,11 +30,11 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><a href="https://oliverstorerj.vercel.app/">Ver ao vivo</a> · projeto de cliente</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://portfolio-coral-gamma-mmz7f80vf7.vercel.app/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Transformo ideias em experiências inesquecíveis, com o retrato do Gabriel sobre fundo vermelho" width="100%"></a>
+      <a href="https://gabrielnovaesdev.vercel.app/"><img src="assets/portfolio.webp" alt="Topo do portfólio: Eu crio sites que as pessoas lembram, com o retrato do Gabriel entre telas dos projetos" width="100%"></a>
       <br><b>Portfólio</b>
-      <br><sub>Meu portfólio em preto, branco e vermelho: vídeo em loop no topo, projetos em vídeo e versão em três idiomas.</sub>
-      <br><sub><code>GSAP</code> <code>SplitText</code> <code>Lenis</code></sub>
-      <br><sub><a href="https://portfolio-coral-gamma-mmz7f80vf7.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/portfolio">Código</a></sub>
+      <br><sub>Um só fundo vivo em WebGL, seis demonstrações que funcionam, óculos 3D e versão em três idiomas.</sub>
+      <br><sub><code>Three.js</code> <code>WebGL</code> <code>Lenis</code> <code>Vite</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/portfolio">Código</a></sub>
     </td>
     <td width="25%" valign="top">
       <a href="https://gabrielnovaesdev.github.io/BMW-Landingpage/"><img src="assets/bmw.webp" alt="BMW M3 Competition verde estacionado ao entardecer" width="100%"></a>
@@ -104,21 +104,44 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
       <br><sub><a href="https://spotifyrework.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/SpotifyRework">Código</a></sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://gabrielnovaesdev.github.io/NovaeStore/"><img src="assets/novaestore.webp" alt="Página inicial da NovaeStore: Seu próximo nível começa aqui" width="100%"></a>
+      <a href="https://novaestore.vercel.app/"><img src="assets/novaestore.webp" alt="Página inicial da NovaeStore: Seu próximo nível começa aqui" width="100%"></a>
       <br><b>NovaeStore</b>
-      <br><sub>Loja de jogos digitais com checkout via Pix, pagamento acompanhado em tempo real e webhook seguro.</sub>
+      <br><sub>Loja de jogos digitais com checkout pelo Mercado Pago (modo de teste), pagamento acompanhado em tempo real e webhook seguro.</sub>
       <br><sub><code>React</code> <code>TypeScript</code> <code>Supabase</code></sub>
-      <br><sub><a href="https://gabrielnovaesdev.github.io/NovaeStore/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/NovaeStore">Código</a></sub>
+      <br><sub><a href="https://novaestore.vercel.app/">Ver ao vivo</a> · código privado</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://jefinhodocorte.com/"><img src="assets/jefinho.webp" alt="Topo da página: Ressecado nunca mais, com quatro tipos de cabelo" width="100%"></a>
+      <br><b>Jefinho do Corte</b>
+      <br><sub>Página de venda de um guia de cuidado com o cabelo: escolha do tipo de cabelo, antes e depois e prévia do guia.</sub>
+      <br><sub><code>React</code> <code>TypeScript</code> <code>GSAP</code> <code>Tailwind</code></sub>
+      <br><sub><a href="https://jefinhodocorte.com/">Ver ao vivo</a> · projeto de cliente</sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://gabrielnovaesdev.github.io/finta-26/"><img src="assets/finta.webp" alt="Abertura do Finta 26 com o personagem da coleção Eclipse Solar" width="100%"></a>
+      <br><b>Finta 26</b>
+      <br><sub>Futebol arcade um contra um no navegador, com oito poderes, carreira e um rival que prevê a jogada.</sub>
+      <br><sub><code>JavaScript</code> <code>Canvas</code> <code>Sem build</code></sub>
+      <br><sub><a href="https://gabrielnovaesdev.github.io/finta-26/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/finta-26">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://orbita-eta-three.vercel.app/"><img src="assets/orbita.webp" alt="Página inicial da Órbita, vitrine da linha iPhone 17" width="100%"></a>
+      <br><b>Órbita</b>
+      <br><sub>Vitrine da linha iPhone 17 com os aparelhos em movimento e vídeos em WebM 80% mais leves.</sub>
+      <br><sub><code>JavaScript</code> <code>GSAP</code> <code>WebM</code></sub>
+      <br><sub><a href="https://orbita-eta-three.vercel.app/">Ver ao vivo</a> · <a href="https://github.com/gabrielnovaesdev/Iphone">Código</a></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://barber-go-sigma.vercel.app/"><img src="assets/barbergo.webp" alt="Boas-vindas do BarberGo: Barbeiro na sua porta" width="100%"></a>
+      <br><b>BarberGo</b>
+      <br><sub>App de barbeiro em domicílio, do agendamento ao acompanhamento do atendimento.</sub>
+      <br><sub><code>React Native</code> <code>Expo</code></sub>
+      <br><sub><a href="https://barber-go-sigma.vercel.app/">Ver ao vivo</a> · código privado</sub>
     </td>
   </tr>
 </table>
-
-### Mais projetos
-
-| Projeto | O que é | Stack |
-|---|---|---|
-| [Órbita](https://orbita-eta-three.vercel.app/) | Vitrine da linha iPhone 17 com os aparelhos em movimento e vídeos em WebM 80% mais leves · [código](https://github.com/gabrielnovaesdev/Iphone) | JavaScript, GSAP |
-| BarberGo | App de barbeiro em domicílio, do agendamento ao acompanhamento do atendimento (código privado) | React Native, Expo |
 
 <details>
 <summary><b>Estudos e projetos da faculdade</b></summary>
@@ -127,6 +150,7 @@ Gosto de projetos em que design e engenharia andam juntos: uma jornada 3D guiada
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [Monitor em C](https://github.com/gabrielnovaesdev/Programacao_Estruturada_em_C_na_era_da_Inteligencia_Artificial) | Média e alerta de temperatura, com versão web | C, HTML |
 | [APS_POO](https://github.com/gabrielnovaesdev/APS_POO) | Projeto em grupo de Programação Orientada a Objetos | Java |
 | [Estudos-C](https://github.com/gabrielnovaesdev/Estudos-C) | Lógica, estruturas e registros em C e C++ | C, C++ |
 | [Estudos](https://github.com/gabrielnovaesdev/Estudos) | Algoritmos em pseudocódigo no VisuAlg | Portugol |
